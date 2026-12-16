@@ -1,0 +1,6 @@
+{
+  "name": "ARIVA Bakes",
+  "description": "ARIVA Bakes is a 100% eggless bakery in Mumbai, India, founded by Vrutti and Monica, crafting chocolate brownie tubs, dessert tins, gifting boxes, and bulk orders with delivery across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
